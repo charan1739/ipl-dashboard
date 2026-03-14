@@ -1,0 +1,42 @@
+.bg-KKR { background-image: linear-gradient(to bottom,#5755a7,#1e293b); }
+.bg-RCB { background-image: linear-gradient(to bottom,#a4261d,#1e293b); }
+.bg-CSK { background-image: linear-gradient(to bottom,#f7db00,#1e293b);}
+.bg-MI  { background-image: linear-gradient(to bottom,#13418b,#1e293b);}
+.bg-SH { background-image: linear-gradient(to bottom,#f26d22,#1e293b);}
+.bg-DC { background-image: linear-gradient(to bottom,#4f5db0,#1e293b); }
+.bg-KXP  { background-image: linear-gradient(to bottom,#d91c1f,#1e293b);}
+.bg-RR  { background-image: linear-gradient(to bottom,#da237b,#1e293b); }
+
+/* Text utilities */
+.text-success { color: #18ed66; }
+.text-danger  { color: #e31a1a; }
+
+.team-match-container {
+  padding: 24px;
+  font-family: 'Bree Serif', serif;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.team-banner {
+  width: 1000px;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 24px;
+}
+
+.latest-match-heading {
+  font-size: 20px;
+  margin-right: auto;
+  padding-left: 230px;
+}
+
+.match-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
